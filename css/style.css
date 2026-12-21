@@ -1,0 +1,62 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    color: #1f1f1f;
+    background-color: #ffffff;
+}
+
+.hero-estudio {
+    background-color: #1f1f1f;
+    color: #ffffff;
+}
+
+.btn-acento {
+    background-color: #5c4b3b;
+    border-color: #5c4b3b;
+    color: #ffffff;
+}
+
+.btn-acento:hover,
+.btn-acento:focus {
+    background-color: #46382b;
+    border-color: #46382b;
+    color: #ffffff;
+}
+
+.texto-secundario {
+    color: #495057;
+}
+
+.cita-pie {
+    color: #495057;
+}
+
+.cita-pie-oscura {
+    color: #d6d6d6;
+}
+
+.img-proyecto {
+    height: 200px;
+    object-fit: cover;
+}
+
+.formulario-iframe {
+    height: 520px;
+}
+
+mark {
+    background-color: #fff3cd;
+    color: #212529;
+}
+
+.enlace-footer {
+    color: #f8f9fa;
+    text-decoration: underline;
+}
+
+.enlace-footer:hover,
+.enlace-footer:focus {
+    color: #d6d6d6;
+}
